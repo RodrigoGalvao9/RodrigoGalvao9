@@ -1,0 +1,46 @@
+{
+  "idioma": "en",
+  "titulo": "",
+  "metricas": {
+    "formato": "grade",
+    "itens": [
+      "contribuicoes",
+      "commits",
+      "prs",
+      "repos"
+    ]
+  },
+  "fusoHorario": "America/Sao_Paulo",
+  "tema": "sunset",
+  "layout": "horizontal",
+  "tamanho": {
+    "largura": 840,
+    "raio": 16
+  },
+  "fonte": {
+    "tamanho": 17
+  },
+  "fundo": {
+    "imagem": "data/fundo.jpg",
+    "escurecer": 0.35
+  },
+  "cores": {
+    "destaque": "#ffd29d",
+    "titulo": "#ffd29d"
+  },
+  "linguagens": {
+    "max": 4,
+    "agruparOutras": true,
+    "ignorar": [
+      "Jupyter Notebook"
+    ],
+    "formato": "rosca",
+    "cores": [
+      "#ffd29d",
+      "#ff8fab",
+      "#c77dff",
+      "#7bdff2",
+      "#b8f2e6"
+    ]
+  }
+}

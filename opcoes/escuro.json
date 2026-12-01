@@ -1,0 +1,35 @@
+{
+  "idioma": "en",
+  "titulo": "",
+  "metricas": {
+    "formato": "grade",
+    "itens": [
+      "contribuicoes",
+      "commits",
+      "prs",
+      "repos"
+    ]
+  },
+  "fusoHorario": "America/Sao_Paulo",
+  "tema": "escuro",
+  "tamanho": {
+    "largura": 840,
+    "raio": 16
+  },
+  "fonte": {
+    "tamanho": 16
+  },
+  "cores": {
+    "destaque": "#ff8a3d",
+    "titulo": "#ff5fd2"
+  },
+  "linguagens": {
+    "max": 5,
+    "agruparOutras": true,
+    "ignorar": [
+      "Jupyter Notebook"
+    ],
+    "formato": "barra",
+    "cores": "oficiais"
+  }
+}

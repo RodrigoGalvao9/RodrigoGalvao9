@@ -1,15 +1,43 @@
 {
-  "tema": "sunset",
   "idioma": "en",
-  "titulo": "My stats",
+  "titulo": "",
   "metricas": {
-    "formato": "lista",
-    "itens": ["contribuicoes", "commits", "prs", "repos"]
+    "formato": "grade",
+    "itens": [
+      "contribuicoes",
+      "commits",
+      "prs",
+      "repos"
+    ]
+  },
+  "fusoHorario": "America/Sao_Paulo",
+  "tema": "sunset",
+  "layout": "horizontal",
+  "tamanho": {
+    "largura": 840,
+    "raio": 16
+  },
+  "fonte": {
+    "tamanho": 17
+  },
+  "fundo": {
+  "imagem": "pica-pau_dormindo.jpeg",
+  "ajuste": "cobrir",
+  "escurecer": 0.35
   },
   "linguagens": {
-    "formato": "barra",
-    "max": 6,
-    "agruparOutras": false,
-    "ignorar": ["Jupyter Notebook"]
+    "max": 4,
+    "agruparOutras": true,
+    "ignorar": [
+      "Jupyter Notebook"
+    ],
+    "formato": "rosca",
+    "cores": [
+      "#ffffff",
+      "#ffd166",
+      "#4a0d52",
+      "#ffb3d9",
+      "#ff9f6e"
+    ]
   }
 }
