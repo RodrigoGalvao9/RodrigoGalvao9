@@ -1,0 +1,12 @@
+{
+  "titulo": "My stats",
+  "metricas": ["contribuicoes", "commits", "prs", "repos"],
+  "linguagens": {
+    "mostrar": true,
+    "max": 6,
+    "ignorar": ["Jupyter Notebook"],
+    "ignorarRepos": []
+  },
+  "cores": ["#ff6a00", "#f720db"],
+  "mostrarData": true
+}
