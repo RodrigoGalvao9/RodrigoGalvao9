@@ -21,7 +21,7 @@
     "tamanho": 17
   },
   "fundo": {
-  "imagem": "pica-pau_dormindo.jpeg",
+  "imagem": "data/pica-pau_dormindo.jpeg",
   "ajuste": "cobrir",
   "escurecer": 0.35
   },
