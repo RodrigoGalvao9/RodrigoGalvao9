@@ -1,12 +1,15 @@
 {
+  "tema": "sunset",
+  "idioma": "en",
   "titulo": "My stats",
-  "metricas": ["contribuicoes", "commits", "prs", "repos"],
-  "linguagens": {
-    "mostrar": true,
-    "max": 6,
-    "ignorar": ["Jupyter Notebook"],
-    "ignorarRepos": []
+  "metricas": {
+    "formato": "lista",
+    "itens": ["contribuicoes", "commits", "prs", "repos"]
   },
-  "cores": ["#ff6a00", "#f720db"],
-  "mostrarData": true
+  "linguagens": {
+    "formato": "barra",
+    "max": 6,
+    "agruparOutras": false,
+    "ignorar": ["Jupyter Notebook"]
+  }
 }

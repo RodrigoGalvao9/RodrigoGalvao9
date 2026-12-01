@@ -13,11 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Gerar card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USUARIO: ${{ github.repository_owner }}
-        run: node scripts/gerar-status.mjs
+      - uses: RodrigoGalvao9/status-card@v1
 
       - name: Commitar se mudou
         run: |
