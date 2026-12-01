@@ -38,8 +38,9 @@
 <div class="stats">
   <h3>My stats</h3>
   <a href="https://github.com/RodrigoGalvao9">
-    <img src="https://ghstats.dev/api/langs?username=rodrigogalvao9&theme=sunset&layout=donut" height="180em" alt="Top Languages"/>
-    <img src="https://ghstats.dev/api/card?username=rodrigogalvao9&theme=sunset&show_ring=false&hide=followers%2Cactive_day%2Cavg%2Cweek%2Cstreak%2Chours%2Cissues%2Cgrade" height="180em" alt="GitHub Stats Card" />
+    <img src="https://gh-stats.com/api/rodrigogalvao9?theme=onyx&widgets=grade%2Cfocus%2Clanguages)" alt="Top Languages"/>
+    <!-- <img src="https://ghstats.dev/api/langs?username=rodrigogalvao9&theme=sunset&layout=donut" height="180em" alt="Top Languages"/> -->
+    <!-- <img src="https://ghstats.dev/api/card?username=rodrigogalvao9&theme=sunset&show_ring=false&hide=followers%2Cactive_day%2Cavg%2Cweek%2Cstreak%2Chours%2Cissues%2Cgrade" height="180em" alt="GitHub Stats Card" /> -->
     <!-- <img src="https://github-readme-stats.vercel.app/api?username=RodrigoGalvao9&show_icons=true&bg_color=135deg,ffa300,ff6347,800080&title_color=ffffff&text_color=ffffff&icon_color=ffffff&hide_border=true&rank_icon=github" height="130em" alt="Profile stats" display="flex"> -->
  <!--   <img src="https://github-readme-streak-stats.herokuapp.com?user=RodrigoGalvao9&theme=sea&hide_border=true&border_radius=10&background=35%2CFFA300%2CFF6347%2C800080&width=600" alt="GitHub Streak" display="flex" height="130em"/>
   -->
