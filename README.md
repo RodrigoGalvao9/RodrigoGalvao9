@@ -36,9 +36,9 @@
 
 
 <div class="stats">
-  <h3>My stats</h3>
+  <h3>My GitHub journey</h3>
   <a href="https://github.com/RodrigoGalvao9">
-    <img src="data/status.svg" alt="My GitHub stats" />
+    <img src="data/status.svg" alt="GitHub activity and contribution history since account creation" />
     <!-- <img src="https://gh-stats.com/api/rodrigogalvao9?theme=onyx&widgets=grade%2Cfocus%2Clanguages)" alt="Top Languages"/> -->
     <!-- <img src="https://ghstats.dev/api/langs?username=rodrigogalvao9&theme=sunset&layout=donut" height="180em" alt="Top Languages"/> -->
     <!-- <img src="https://ghstats.dev/api/card?username=rodrigogalvao9&theme=sunset&show_ring=false&hide=followers%2Cactive_day%2Cavg%2Cweek%2Cstreak%2Chours%2Cissues%2Cgrade" height="180em" alt="GitHub Stats Card" /> -->

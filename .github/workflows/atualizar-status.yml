@@ -1,7 +1,8 @@
 name: Atualizar status
 
-# só roda quando você mandar
 on:
+  schedule:
+    - cron: "0 12 1 * *"
   workflow_dispatch:
 
 permissions:
@@ -13,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: RodrigoGalvao9/status-card@v1.1.1
+      - uses: RodrigoGalvao9/status-card@v1.1.2
         with:
           token: ${{ secrets.STATUS_CARD_TOKEN }}
 

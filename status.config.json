@@ -1,15 +1,23 @@
 {
   "idioma": "en",
-  "titulo": "",
+  "titulo": "My GitHub journey",
   "metricas": {
     "formato": "grade",
     "itens": [
       "contribuicoes",
       "commits",
       "prs",
-      "repos"
+      "issues",
+      "reviews",
+      "reposContribuidos",
+      "anosGithub"
     ]
   },
+  "periodoContribuicoes": {
+    "inicio": "criacao",
+    "fim": "agora"
+  },
+  "calendarioContribuicoes": true,
   "fusoHorario": "America/Sao_Paulo",
   "tema": "sunset",
   "repositorios": {
@@ -31,17 +39,17 @@
   "escurecer": 0.35
   },
   "linguagens": {
-    "max": 4,
+    "max": 5,
     "agruparOutras": true,
     "ignorar": [
       "Jupyter Notebook"
     ],
     "formato": "rosca",
     "cores": [
-      "#ffffff",
       "#ffd166",
-      "#4a0d52",
       "#ffb3d9",
+      "#c77dff",
+      "#4ecdc4",
       "#ff9f6e"
     ]
   }
