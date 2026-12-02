@@ -12,6 +12,11 @@
   },
   "fusoHorario": "America/Sao_Paulo",
   "tema": "sunset",
+  "repositorios": {
+    "organizacoes": true,
+    "incluirForks": true,
+    "incluirPrivados": true
+  },
   "layout": "horizontal",
   "tamanho": {
     "largura": 840,

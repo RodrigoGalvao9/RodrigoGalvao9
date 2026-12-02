@@ -13,7 +13,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: RodrigoGalvao9/status-card@v1.0.0
+      - uses: RodrigoGalvao9/status-card@v1.1.1
+        with:
+          token: ${{ secrets.STATUS_CARD_TOKEN }}
 
       - name: Commitar se mudou
         run: |
