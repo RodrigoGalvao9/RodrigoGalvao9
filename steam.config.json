@@ -1,0 +1,39 @@
+{
+  "idioma": "en",
+  "titulo": "My Steam library",
+  "layout": "horizontal",
+  "tema": "escuro",
+  "fundo": {
+    "cores": ["#171a21", "#1b2838", "#2a475e"],
+    "angulo": 135
+  },
+  "cores": {
+    "texto": "#c7d5e0",
+    "titulo": "#66c0f4",
+    "destaque": "#66c0f4",
+    "borda": "#2a475e"
+  },
+  "tamanho": {
+    "largura": 840,
+    "raio": 16
+  },
+  "fonte": {
+    "tamanho": 17
+  },
+  "fusoHorario": "America/Sao_Paulo",
+  "metricas": {
+    "formato": "grade",
+    "itens": [
+      "steamJogos",
+      "steamHoras"
+    ]
+  },
+  "linguagens": {
+    "formato": "oculto"
+  },
+  "steam": {
+    "ativo": true,
+    "topJogos": 5,
+    "ordenar": "total"
+  }
+}

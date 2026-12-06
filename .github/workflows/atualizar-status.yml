@@ -14,15 +14,25 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: RodrigoGalvao9/status-card@v1.1.2
+      - name: Card do GitHub
+        uses: RodrigoGalvao9/status-card@v1
         with:
           token: ${{ secrets.STATUS_CARD_TOKEN }}
+
+      - name: Card da Steam
+        uses: RodrigoGalvao9/status-card@v1
+        with:
+          config: steam.config.json
+          saida: data/steam.svg
+          token: ${{ secrets.STATUS_CARD_TOKEN }}
+          steam-api-key: ${{ secrets.STEAM_API_KEY }}
+          steam-id: https://steamcommunity.com/id/zangadow667/
 
       - name: Commitar se mudou
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/status.svg
+          git add data/status.svg data/steam.svg
           git diff --staged --quiet && exit 0
-          git commit -m "chore: atualiza card de status"
+          git commit -m "chore: atualiza cards de status"
           git push

@@ -49,6 +49,14 @@
 </div>
 
 
+<div class="steam">
+  <h3>My Steam library</h3>
+  <a href="https://steamcommunity.com/id/zangadow667/">
+    <img src="data/steam.svg" alt="Steam library stats: games owned, total hours played and most played games" />
+  </a>
+</div>
+
+
 <div class="tecnologias">
   <h3>My Technologies</h3>
   <details>
